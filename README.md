@@ -40,3 +40,11 @@ Completed with the help of a tutorial and hands-on implementation.
 ## Dashboard Preview
 
 ![Financial Report Dashboard](Financial_Report.PNG)
+
+## Project File
+
+[Download Power BI Dashboard (.pbix)](Financial_Report%20Project_2.pbix)
+
+## Dashboard Preview
+
+![Financial Report Dashboard](Financial_Report.PNG)
