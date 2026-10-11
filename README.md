@@ -36,3 +36,7 @@ This project is an interactive Financial Report Dashboard built using Microsoft 
 
 ## Project Status
 Completed with the help of a tutorial and hands-on implementation.
+
+## Dashboard Preview
+
+![Financial Report Dashboard](Financial_Report.PNG)
